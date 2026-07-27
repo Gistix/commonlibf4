@@ -125,6 +125,7 @@ namespace RE
 
 		class State
 		{
+		public:
 			// members
 			ShadowSceneNode*              shadowSceneNode[5];                      // 00
 			float                         timerValues[6];                          // 28

@@ -320,6 +320,20 @@ namespace RE
 			return func(this, a_enable);
 		}
 
+		void UpdateAnimation(float a_delta)
+		{
+			using func_t = decltype(&PlayerCharacter::UpdateAnimation);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::UpdateAnimation };
+			return func(this, a_delta);
+		}
+
+		bool HandlePositionPlayerRequest()
+		{
+			using func_t = decltype(&PlayerCharacter::HandlePositionPlayerRequest);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::HandlePositionPlayerRequest };
+			return func(this);
+		}
+
 		// members
 		BSSpinLock                                                     actorToDisplayOnHUDLock;              // 628
 		BSSpinLock                                                     questTargetLock;                      // 630
@@ -339,7 +353,7 @@ namespace RE
 		BSTArray<ImageSpaceModifierInstanceForm*>                      animationImageSpaceInstances;         // 798
 		BSTArray<BSTTuple<NiPointer<NiLight>, bool>>                   playerLights;                         // 7B0
 		BSSimpleList<TESQuestStageItem*>                               questLog;                             // 7C8
-		BSTArray<BGSInstancedQuestObjective>                           objectives;                           // 7D9
+		BSTArray<BGSInstancedQuestObjective>                           objectives;                           // 7D8
 		BSTHashMap<TESQuest*, QuestTargetArray*>                       questTargets;                         // 7F0
 		BSTHashMap<std::uint32_t, SayOnceTimeStampStruct>              currentSayOnceInfosMap;               // 820
 		BSTHashMap<std::uint32_t, SayOnceTimeStampStruct>              currentSpeechRepeatMap;               // 850
